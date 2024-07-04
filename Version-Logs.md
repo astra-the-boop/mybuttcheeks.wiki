@@ -2,6 +2,15 @@
 Anything in this stage is meant mostly for testing, and extremely early-on development. No endings will be available yet during this stage. <3 Please be patient!!
 ***
 
+### [Astropath 0.2.0 (4 Jul 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.2.0)
+**Game:**
+- Added a "return back to bed" button on certain scenes
+- Replaced some placeholder dialogues with continuing to another scene
+- Added new dialogue
+- Added new buttons (either linking to dialogue, or a new scene)
+- Added three new scenes (one of which is using temporary placeholder art assets; the rest are empty)
+
+
 ### [Astropath 0.1.2 (2 Jul 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.1.2)
 **Game:**
 - Changed some dialogues.
