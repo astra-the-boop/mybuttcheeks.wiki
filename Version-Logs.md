@@ -2,6 +2,14 @@
 Anything in this stage is meant mostly for testing, and extremely early-on development. No endings will be available yet during this stage. <3 Please be patient!!
 ***
 
+### [Astropath 0.2.2 (7 Jul 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.2.2)
+**Game:**
+- Added new assets to the closet scene
+- Minor visual changes to some buttons
+- Added new dialogue
+- Added method to return from `pc_desktop` scene
+
+
 ### [Astropath 0.2.1 (5 Jul 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.2.1)
 **Game:**
 - Added new scene.
