@@ -2,6 +2,28 @@
 Anything in this stage is meant mostly for testing, and extremely early-on development. No endings will be available yet during this stage. <3 Please be patient!!
 ***
 
+### [Astropath 1.0.0 (18 Aug 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.3.0)
+**System:**
+- Added title screen
+- Added save file system
+
+**Game:**
+- Dialogue/text changes and fixes
+- Closet now unlockable after finishing lock puzzle
+
+
+### [Astropath 0.3.0 (10 Aug 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.3.0)
+**Game:**
+- Changed some text in "Notes" app on the computer
+- Added an email on "Mail app
+- Added some new scenes
+
+
+### [Astropath 0.2.3 (12 Jul 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.2.3)
+**Game:**
+- Added a few "apps" onto computer desktop
+
+
 ### [Astropath 0.2.2 (7 Jul 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.2.2)
 **Game:**
 - Added new assets to the closet scene
