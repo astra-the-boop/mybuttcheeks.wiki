@@ -1,1 +1,1 @@
-Written using Godot 4 engine on macOS
+Work in progress point-and-click story/puzzle game written in Godot 4.
