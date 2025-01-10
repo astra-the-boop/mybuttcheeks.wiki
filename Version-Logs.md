@@ -2,7 +2,13 @@
 Anything in this stage is meant mostly for testing, and extremely early-on development. No endings will be available yet during this stage. <3 Please be patient!!
 ***
 
-### [Astropath 1.0.0 (18 Aug 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-0.3.0)
+### [Astropath 1.0.1 (26 Aug 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-1.0.1)
+**System:**
+- Quit button on title screen now functional
+- Credits button on title screen now links to credits page on the repo's wiki
+
+
+### [Astropath 1.0.0 (18 Aug 2024)](https://github.com/astra-the-boop/mybuttcheeks/releases/tag/astp-1.0.0)
 **System:**
 - Added title screen
 - Added save file system
